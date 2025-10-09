@@ -11,8 +11,10 @@ const ProjectCard = ({project}) => {
           src={project.image} 
           alt={`${project.name} cover`} 
           style={{
+            height: "auto",
+            minHeight: "100%",
             transform: hover ? `translateY(${project.hoverY})` : "translateY(0%)",
-            transition: "transform 10s ease-in-out"
+            transition: "transform 8s ease-in-out"
           }}
           onMouseEnter={() => setHover(true)}
           onMouseLeave={() => setHover(false)}  
@@ -23,19 +25,23 @@ const ProjectCard = ({project}) => {
         <p>{project.description}</p>
       </div>
       <div className="project__stack">
-        {project.stack.map((item, index) => 
-            <div key={index} className="stack-images">
-              <img 
+        <div className="stack-images">
+          {project.stack.map((item, index) => 
+            <img 
+              key={index}
               title={item.name}
               src={item.icon}
               alt={`${item.name} logo`}
-              />
-            </div>
-        )}
+            />
+          )}
+        </div>
       </div>
       <div className="project__links">
         <a href={project.github} target="_blank"><i className="fa-brands fa-github"></i>Github</a>
-        {project.name === "Portfolio Checker" ? <a className="disabled_link" title="Not available yet"><i className="fa-solid fa-arrow-up-right-from-square"></i>Live Site</a> : <a href={project.demo} target="_blank"><i className="fa-solid fa-arrow-up-right-from-square"></i>Live Site</a>}
+        {project.demo ? 
+          <a href={project.demo} target="_blank"><i className="fa-solid fa-arrow-up-right-from-square"></i>Live Site</a> : 
+          <a className="disabled" title="Not available yet"><i className="fa-solid fa-arrow-up-right-from-square"></i>Live Site</a>
+        }
       </div>
     </div>
   )
