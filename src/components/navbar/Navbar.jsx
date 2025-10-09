@@ -5,6 +5,8 @@ const Navbar = () => {
   const [navList, setNavList] = useState(false);
 
   const navRef = useRef(null);
+  const mobileMenuRef = useRef(null);
+  const hamburgerRef = useRef(null);
 
   // Hide/Show navbar on scroll down/up
   useEffect(() => {
@@ -17,7 +19,8 @@ const Navbar = () => {
         if (prevScroll > currentScroll) {
             navbar.style.transform = "translateY(0)";
         } else {
-            navbar.style.transform = "translateY(-8vh)";
+            const navbarHeight = navbar.offsetHeight;
+            navbar.style.transform = `translateY(-${navbarHeight}px)`;
         }
 
         prevScroll = currentScroll;
@@ -27,6 +30,27 @@ const Navbar = () => {
 
     return () => window.removeEventListener("scroll", handleScroll);
   }, [])
+
+  // Close mobile menu when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (navList && 
+          mobileMenuRef.current && 
+          !mobileMenuRef.current.contains(event.target) &&
+          hamburgerRef.current &&
+          !hamburgerRef.current.contains(event.target)) {
+        setNavList(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, [navList]);
+
+  // Close mobile menu when a nav link is clicked
+  const handleNavLinkClick = () => {
+    setNavList(false);
+  };
 
   return (
     <nav 
@@ -46,19 +70,25 @@ const Navbar = () => {
             </a>
           </li>
         </ul>
-        <ul className={navList ? "navbar__links side" : "navbar__links right"}>
+        <ul 
+          className={navList ? "navbar__links side" : "navbar__links right"}
+          ref={mobileMenuRef}
+        >
           <li>
-            <a href="#about">About</a>
+            <a href="#about" onClick={handleNavLinkClick}>About</a>
           </li>
           <li>
-            <a href="#projects">Projects</a>
+            <a href="#experience" onClick={handleNavLinkClick}>Experience</a>
           </li>
           <li>
-            <a href="#contact">Contact</a>
+            <a href="#projects" onClick={handleNavLinkClick}>Projects</a>
+          </li>
+          <li>
+            <a href="#contact" onClick={handleNavLinkClick}>Contact</a>
           </li>
         </ul>
 
-        <div className="hamburger">
+        <div className="hamburger" ref={hamburgerRef}>
           <button
             aria-label="Open/Close menu"
             onClick={() => setNavList(!navList)}

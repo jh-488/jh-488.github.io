@@ -15,13 +15,11 @@ const Hero = () => {
       </div>
       <div className="accomplishments wrapper">
         <div className="techstack">
-          <h4>Tech Stack:</h4>
-          {techstack.map((tech, index) => 
-            <img title={tech.name} src={tech.icon} alt={`${tech.name} logo`} key={index}/>)}
-        </div>
-        <div className="certification">
-          <h4>Certification:</h4>
-          <p><a href="https://www.coursera.org/professional-certificates/meta-front-end-developer" target="_blank">Meta Front-End Developer Professional Certificate</a></p>
+          <h4>Tech Stack</h4>
+          <div className="tech-icons">
+            {techstack.map((tech, index) => 
+              <img title={tech.name} src={tech.icon} alt={`${tech.name} logo`} key={index}/>)}
+          </div>
         </div>
       </div>
     </section>

@@ -10,17 +10,22 @@ const About = () => {
             <img src="/assets/about-img.webp" alt="about section image" />
           </div>
           <div className="about__info">
-            <h4>A Web Developer based in Germany  <i className="fa fa-location-dot"></i></h4>
+            <h4>Full Stack Developer based in Germany  <i className="fa fa-location-dot"></i></h4>
             <p>
-              I'm a Web Developer from Morocco, living in Germany. Proficient in creating clean,
-              user-friendly interfaces. I work with frameworks like React and
-              enjoy optimizing code for smooth website performance. My toolkit
-              includes HTML, CSS and JavaScript, helping me bring designs to
-              life with simplicity and efficiency. I'm passionate about learning
-              and staying updated with the latest trends in web development. As
-              a team player, I thrive for collaborating with colleagues to
-              deliver impactful and responsive web experiences. Excited to
-              contribute my skills to projects that prioritize clean code and user satisfaction.
+              Full Stack Developer from Morocco, currently living in Germany and working as a Software Developer 
+              at TU Bergakademie Freiberg. I specialize in building modern web 
+              applications using React, Vue.js, TypeScript, and Node.js. My experience spans from creating 
+              interactive user interfaces to developing robust backend systems with databases like MySQL and MongoDB.
+            </p>
+            <p>
+              Currently, I'm working on enhancing <a href="https://edrys-labs.github.io/" target="_blank">Edrys-Lite</a>, a peer-to-peer browser application for remote labs, 
+              where I implement cutting-edge technologies like WebRTC and WebSocket communication. I also maintain 
+              CI/CD pipelines with GitHub Actions and containerize applications using Docker.
+            </p>
+            <p>
+              In addition to optimizing performance and creating seamless user experiences,
+              I also enjoy working with colleagues to deliver impactful solutions that 
+              prioritize both technical excellence and user satisfaction.
             </p>
           </div>
         </div>

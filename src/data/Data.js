@@ -112,11 +112,57 @@ export const techstack = [
         icon: "/assets/techstack/react.webp"
     },
     {
+        name: "Vue.js",
+        icon: "/assets/techstack/vue.webp"
+    },
+    {
         name: "NodeJs",
         icon: "/assets/techstack/nodejs.webp"
     },
     {
         name: "Python",
         icon: "/assets/techstack/python.webp"
+    }
+];
+
+
+export const experiences = [
+    {
+        role: "Software Developer",
+        company: "TU Bergakademie Freiberg - Institute of Computer Science",
+        duration: "Oct 2024 - Present",
+        tasks: [
+            {
+                text: "Enhanced and optimized ",
+                link: { url: "https://edrys-labs.github.io/", text: "Edrys-Lite" },
+                continuation: ", a peer-to-peer browser app for open sharing and development of remote labs."
+            },
+            "Led further development of the user interface using Vue.js and Vuetify, improving usability and performance.",
+            "Integrated and expanded computer science lab modules for interactive online environments.",
+            "Implemented a WebSocket fallback to ensure reliable peer-to-peer communication when WebRTC is unavailable.",
+            "Created and maintained GitHub Actions workflows for continuous integration, automated testing, and Docker image deployment.",
+            "Supported project partners at TUBAF in developing and deploying individual lab modules."
+            ],
+        techstack: [
+            {
+                name: "TypeScript",
+                icon: "/assets/techstack/typescript.webp"
+            },
+            {
+                name: "Vue.js",
+                icon: "/assets/techstack/vue.webp"
+            },
+            {
+                name: "NodeJs",
+                icon: "/assets/techstack/nodejs.webp"
+            },
+            {   name: "WebRTC",
+                icon: "/assets/techstack/webrtc.webp"
+            },
+            {
+                name: "Docker",
+                icon: "/assets/techstack/docker.webp"
+            }
+        ]
     }
 ];

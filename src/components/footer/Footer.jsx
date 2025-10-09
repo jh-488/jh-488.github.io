@@ -4,7 +4,7 @@ const Footer = () => {
   return (
     <footer>
       <div className="rights">
-        <span>© 2023 Jihad Hyadi.</span>
+        <span>© 2025 Jihad Hyadi.</span>
       </div>
     </footer>
   )

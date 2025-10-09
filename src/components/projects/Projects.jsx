@@ -6,7 +6,7 @@ const Projects = () => {
   return (
     <section className="projects padding" id="projects">
       <div className="container">
-        <h2 className="title">PROJECTS</h2>
+        <h2 className="title">PERSONAL PROJECTS</h2>
         <div className="projects__cards">
             {projects.map((project, index) => 
                 <ProjectCard 
