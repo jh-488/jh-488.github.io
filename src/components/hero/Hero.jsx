@@ -1,26 +1,30 @@
 import "./Hero.css";
-import { techstack } from "../../data/Data";
+import HeroAnimation from "./HeroAnimation";
 
 const Hero = () => {
   return (
-    <section className="hero">
-      <div className="wrapper">
-        <div className="hero__image">
-          <img src="/assets/profile_image.webp" alt="Profile image" />
-        </div>
-        <div className="hero__info">
-          <h4>Hello, I am Jihad!</h4>
-          <p>Breathing Life into Websites</p>
-        </div>
-      </div>
-      <div className="accomplishments wrapper">
-        <div className="techstack">
-          <h4>Tech Stack</h4>
-          <div className="tech-icons">
-            {techstack.map((tech, index) => 
-              <img title={tech.name} src={tech.icon} alt={`${tech.name} logo`} key={index}/>)}
+    <section className="hero" id="top">
+      <div className="hero__info">
+        <div className="hero__person">
+          <img src="/assets/profile_image.webp" alt="Portrait of Jihad Hyadi" width="68" height="68" />
+          <div>
+            <strong>Full-stack developer</strong><br />
+            <span className="soft">Based in Germany</span>
           </div>
         </div>
+        <h1>I build <span>open-source</span> tools for remote labs and online teaching</h1>
+        <p className="hero__intro soft">
+          Real-time web apps, developer tools, and code that runs on real hardware straight
+          from the browser. Mostly TypeScript, Vue and Node.js.
+        </p>
+        <div className="hero__links">
+          <a className="btn" href="#work">See my work</a>
+          <a href="https://github.com/jh-488" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/jihadhyadi" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div className="hero__panel">
+        <HeroAnimation />
       </div>
     </section>
   )

@@ -1,127 +1,99 @@
+// layout: "wide" (image on top, full width), "side" (image beside the text) or "small" (half width)
 export const projects = [
     {
-        image: "/assets/projects-imgs/portfolio_checker.webp",
-        name: "Portfolio Checker",
-        description: "a Full Stack project that allows users to track their crypto assets and get real-time data.",
-        stack: [
-            {
-                name: "React",
-                icon: "/assets/projects-stack/react.webp"
-            },
-            {
-                name: "NodeJs",
-                icon: "/assets/projects-stack/nodejs.webp"
-            },
-            {
-                name: "MySQL",
-                icon: "/assets/projects-stack/mysql.webp"
-            }
+        name: "edrys-Lite",
+        layout: "wide",
+        image: {
+            src: "/assets/projects/edrys-lite.webp",
+            alt: "edrys-Lite start page with three remote lab classes, each showing a photo of its hardware",
+            width: 1440,
+            height: 720
+        },
+        description: "A peer-to-peer platform for remote labs. Students program real lab hardware from their browser, and teachers need no server to run a class.",
+        stack: "TypeScript, Vue, Yjs, WebRTC, WebSocket, Playwright",
+        tasksTitle: "What I did as main contributor",
+        tasks: [
+            "Made classes tamper-resistant: every user has a key pair, and each peer verifies signed setup, rooms, chat and presence.",
+            "Added WebSocket as an alternative to WebRTC, with live video over both.",
+            "Redesigned the interface with themes, a phone layout, translations and right-to-left support.",
+            "Set up unit tests, end-to-end tests with several peers, and automated releases."
         ],
-        github: "https://github.com/jh-488/portfolio_checker",
-        demo: "",
-        hoverY: "-69%"
+        links: [
+            { text: "Open the app", url: "https://edrys-labs.github.io" },
+            { text: "View the code", url: "https://github.com/edrys-labs/edrys-Lite" }
+        ]
     },
     {
-        image: "/assets/projects-imgs/mycarrental.webp",
-        name: "myCarRental",
-        description: "a modern design frontend project for a car rental service created using React.",
-        stack: [
-            {
-                name: "React",
-                icon: "/assets/projects-stack/react.webp"
-            },
-            {
-                name: "HTML",
-                icon: "/assets/projects-stack/html.webp"
-            },
-            {
-                name: "CSS",
-                icon: "/assets/projects-stack/css.webp"
-            }
+        name: "LiaScript-Exporter",
+        layout: "side",
+        image: {
+            src: "/assets/projects/liascript-exporter.webp",
+            alt: "LiaScript Exporter web app with a file upload area",
+            width: 1000,
+            height: 700
+        },
+        description: "Turns interactive online courses into packages for learning platforms, and into PDF, ePub, DOCX and Android apps.",
+        stack: "TypeScript, Electron, Node.js, GitHub Actions",
+        tasksTitle: "What I did",
+        tasks: [
+            "Built the web app, which exports entirely in the browser.",
+            "Built the desktop app, with automatic updates.",
+            "Added DOCX export and reworked ePub export."
         ],
-        github: "https://github.com/jh-488/mycarrental-react",
-        demo: "https://jh-488.github.io/mycarrental-react/",
-        hoverY: "-85%"
+        links: [
+            { text: "Open the app", url: "https://liascript.github.io/LiaScript-Exporter/" },
+            { text: "View the code", url: "https://github.com/LiaScript/LiaScript-Exporter" }
+        ]
     },
     {
-        image: "/assets/projects-imgs/mycoins.webp",
-        name: "myCoins",
-        description: "a React app that uses the CoinGecko API to display top cryptos based on their marketcap and important data about each one.",
-        stack: [
-            {
-                name: "React",
-                icon: "/assets/projects-stack/react.webp"
-            },
-            {
-                name: "TypeScript",
-                icon: "/assets/projects-stack/typescript.webp"
-            },
-            {
-                name: "CSS",
-                icon: "/assets/projects-stack/css.webp"
-            }
-        ],
-        github: "https://github.com/jh-488/mycoins_ts",
-        demo: "https://mycoinss.netlify.app/",
-        hoverY: "-35%"
+        // No image: Projects.jsx shows a code sample instead
+        name: "edrys-dev",
+        layout: "small",
+        description: "A local dev server for labs. Write a lab in one file and every open tab updates when you save. AI agents can connect to it over MCP to build and check labs.",
+        stack: "TypeScript, Node.js, MCP",
+        links: [
+            { text: "View the code", url: "https://github.com/edrys-labs/edrys-devserver" }
+        ]
     },
     {
-        image: "/assets/projects-imgs/myshop.webp",
-        name: "myShop",
-        description: "a Full Stack shopping cart created using MERN stack (MongoDB, Express, React and NodeJs).",
-        stack: [
-            {
-                name: "NodeJs",
-                icon: "/assets/projects-stack/nodejs.webp"
-            },
-            {
-                name: "React",
-                icon: "/assets/projects-stack/react.webp"
-            },
-            {
-                name: "MongoDB",
-                icon: "/assets/projects-stack/mongodb.webp"
-            }
-        ],
-        github: "https://github.com/jh-488/myshop-mern",
-        demo: "https://myshop-mern.netlify.app/",
-        hoverY: "-48%"
+        name: "Arduino from the browser",
+        layout: "small",
+        image: {
+            src: "/assets/projects/station-flasher.webp",
+            alt: "Station Flasher showing a compile error, then a successful upload to an Arduino Uno",
+            width: 1030,
+            height: 720
+        },
+        description: "Compiles Arduino code in the browser and flashes it to a real board over USB, with nothing to install. ESP32 code goes through a sandboxed compile server I wrote.",
+        stack: "JavaScript, WebAssembly, Web Serial, Docker",
+        links: [
+            { text: "Flasher code", url: "https://github.com/edrys-labs/module-station-flasher" },
+            { text: "Compiler code", url: "https://github.com/edrys-labs/avr-gcc-wasm" }
+        ]
     }
 ];
 
 
-export const techstack = [
+export const alsoBuilt = [
     {
-        name: "HTML",
-        icon: "/assets/techstack/html.webp"
+        name: "LiaGraph",
+        url: "https://liascript.github.io/LiaGraph/",
+        description: "Interactive network graph of the LiaScript open-source community"
     },
     {
-        name: "CSS",
-        icon: "/assets/techstack/css.webp"
+        name: "Module test suite",
+        url: "https://github.com/edrys-labs/edrys-module-tests",
+        description: "Playwright tests that run lab modules in real classes with several peers"
     },
     {
-        name: "JavaScript",
-        icon: "/assets/techstack/js.webp"
+        name: "MicroPython simulator",
+        url: "https://github.com/edrys-labs/module-micropython-simulator",
+        description: "Simulated Calliope mini and micro:bit boards for lab classes"
     },
     {
-        name: "TypeScript",
-        icon: "/assets/techstack/typescript.webp"
-    },
-    {
-        name: "React",
-        icon: "/assets/techstack/react.webp"
-    },
-    {
-        name: "Vue.js",
-        icon: "/assets/techstack/vue.webp"
-    },
-    {
-        name: "NodeJs",
-        icon: "/assets/techstack/nodejs.webp"
-    },
-    {
-        name: "Python",
-        icon: "/assets/techstack/python.webp"
+        name: "Skills for AI agents",
+        url: "https://github.com/edrys-labs/skills",
+        description: "Teach coding agents to create edrys labs and modules"
     }
 ];
 
@@ -129,40 +101,13 @@ export const techstack = [
 export const experiences = [
     {
         role: "Software Developer",
-        company: "TU Bergakademie Freiberg - Institute of Computer Science",
-        duration: "Oct 2024 - Present",
+        company: "TU Bergakademie Freiberg, Institute of Computer Science",
+        duration: "October 2024 to present",
         tasks: [
-            {
-                text: "Enhanced and optimized ",
-                link: { url: "https://edrys-labs.github.io/", text: "Edrys-Lite" },
-                continuation: ", a peer-to-peer browser app for open sharing and development of remote labs."
-            },
-            "Led further development of the user interface using Vue.js and Vuetify, improving usability and performance.",
-            "Integrated and expanded computer science lab modules for interactive online environments.",
-            "Implemented a WebSocket fallback to ensure reliable peer-to-peer communication when WebRTC is unavailable.",
-            "Created and maintained GitHub Actions workflows for continuous integration, automated testing, and Docker image deployment.",
-            "Supported project partners at TUBAF in developing and deploying individual lab modules."
-            ],
-        techstack: [
-            {
-                name: "TypeScript",
-                icon: "/assets/techstack/typescript.webp"
-            },
-            {
-                name: "Vue.js",
-                icon: "/assets/techstack/vue.webp"
-            },
-            {
-                name: "NodeJs",
-                icon: "/assets/techstack/nodejs.webp"
-            },
-            {   name: "WebRTC",
-                icon: "/assets/techstack/webrtc.webp"
-            },
-            {
-                name: "Docker",
-                icon: "/assets/techstack/docker.webp"
-            }
+            "Develop edrys-Lite and its modules, and contribute to LiaScript.",
+            "Build and maintain remote labs used in computer science teaching, including Embedded Systems.",
+            "Support project partners in developing and deploying their own lab modules.",
+            "Run the build, test and release pipelines with GitHub Actions and Docker."
         ]
     }
 ];
